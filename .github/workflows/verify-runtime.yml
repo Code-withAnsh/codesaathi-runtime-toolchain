@@ -34,6 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           cd source
+          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v test_prepare.py
           python3 prepare.py
           install -m 644 Dockerfile stage/Dockerfile
           install -m 644 .dockerignore stage/.dockerignore
