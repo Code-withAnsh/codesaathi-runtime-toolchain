@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           cd source
-          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v test_prepare.py
+          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v test_prepare.py test_inventory.py
           python3 prepare.py
           install -m 644 Dockerfile stage/Dockerfile
           install -m 644 .dockerignore stage/.dockerignore
@@ -49,7 +49,10 @@ jobs:
           set -euo pipefail
           base=docker.io/library/alpine@sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1
           docker pull --platform linux/amd64 "$base"
-          docker run --rm --network none --read-only "$base" apk info --legacy-info -v > "$RUNNER_TEMP/base-packages.txt"
+          docker run --rm --network none --read-only "$base" /sbin/apk info --legacy-info -v > "$RUNNER_TEMP/base-packages.txt"
+          base_id=$(docker create --network none "$base")
+          docker export "$base_id" -o "$RUNNER_TEMP/base-rootfs.tar"
+          docker rm "$base_id" >/dev/null
           docker buildx build --platform linux/amd64 --network none --provenance=false --sbom=false --load --tag codesaathi-runtime:generic-candidate source/stage
           docker image inspect --format '{{.Id}} {{.Os}} {{.Architecture}} {{.Size}}' codesaathi-runtime:generic-candidate
       - name: Verify all six fixed compiler smokes
@@ -59,11 +62,13 @@ jobs:
       - name: Exact installed package and runtime filesystem evidence
         run: |
           set -euo pipefail
-          docker run --rm --network none --read-only codesaathi-runtime:generic-candidate apk info --legacy-info -v > "$RUNNER_TEMP/runtime-packages.txt"
+          docker run --rm --network none --read-only codesaathi-runtime:generic-candidate /sbin/apk info --legacy-info -v > "$RUNNER_TEMP/runtime-packages.txt"
           id=$(docker create --network none codesaathi-runtime:generic-candidate)
           trap 'docker rm "$id" >/dev/null' EXIT
           docker export "$id" -o "$RUNNER_TEMP/runtime-rootfs.tar"
           test "$(stat -c%s "$RUNNER_TEMP/runtime-rootfs.tar")" -le 1200000000
           sha256sum "$RUNNER_TEMP/runtime-rootfs.tar"
-          python3 source/inventory.py "$RUNNER_TEMP/base-packages.txt" "$RUNNER_TEMP/runtime-packages.txt" "$RUNNER_TEMP/runtime-rootfs.tar" "$RUNNER_TEMP/runtime-closure.json"
+          image_id=$(docker image inspect --format '{{.Id}}' codesaathi-runtime:generic-candidate)
+          docker image inspect codesaathi-runtime:generic-candidate > "$RUNNER_TEMP/runtime-config.json"
+          python3 source/inventory.py "$RUNNER_TEMP/base-rootfs.tar" "$RUNNER_TEMP/runtime-rootfs.tar" "$RUNNER_TEMP/base-packages.txt" "$RUNNER_TEMP/runtime-packages.txt" "$RUNNER_TEMP/runtime-config.json" "$image_id" "$RUNNER_TEMP/runtime-closure.json"
           printf 'GENERIC_BUILD_ONLY_VERIFIED_NO_REGISTRY_PUSH\n'
