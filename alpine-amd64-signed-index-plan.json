@@ -1,0 +1,1546 @@
+{
+  "schema": "codesaathi-amd64-index-plan-v1",
+  "status": "METADATA_ONLY_NOT_BUILD_AUTHORIZED",
+  "baseImage": "docker.io/library/alpine@sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1",
+  "upstreamMultiArchIndex": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+  "officialImagesSourceCommit": "147b9428e1d7883705f06daa898840309583b54e",
+  "baseLayerMetadataBytes": 3873817,
+  "release": "3.25.1",
+  "repositoryBranch": "v3.25",
+  "platform": "linux/amd64",
+  "signedIndexSha256": {
+    "main": "d2629c6a029b73fe8b71f4b748b563559773d0833a9f1f4f44c89e4aa0acd986",
+    "community": "e3edaf801c496504704c8572eb96a11987ad3808ee38664f04daa9b5a7f907d6"
+  },
+  "indexPublicKeyPemSha256": "207e4696d3c05f7cb05966aee557307151f1f00217af4143c1bcaf33b8df733f",
+  "indexPublicKeyDerSha256": "8a70fc55f1a6fb2a392ad5a3e71aff82a637b2b33659c046f6b6a909bb5d1ab7",
+  "signatureVerification": "RSA-SHA1 verified each compressed signed index body, key cross-check official project",
+  "resolverStatus": "conservative metadata resolver success; official apk offline resolver and payload verification still required",
+  "packageCount": 87,
+  "archiveBytes": 309118530,
+  "installedBytes": 727378081,
+  "wholePackageSha256Available": false,
+  "packagePayloadDownloaded": false,
+  "packages": [
+    {
+      "file": "busybox-1.38.0-r13.apk",
+      "repo": "main",
+      "package": "busybox",
+      "version": "1.38.0-r13",
+      "size": 510490,
+      "checksum": "Q1WsTQpK2oadSZMeBMM/nYCq+iZBo=",
+      "installed": 821732,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "busybox",
+      "commit": "4d62dac8d4f41291a4424ce7bc29773a53d72336",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "musl-1.2.6-r9.apk",
+      "repo": "main",
+      "package": "musl",
+      "version": "1.2.6-r9",
+      "size": 415514,
+      "checksum": "Q1vbbMKj1K7vo4MVpjBKiUDwU4SD4=",
+      "installed": 670312,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "musl",
+      "commit": "f38c79623bcab99467ca6e99bc76a85f6bdd0ba7",
+      "dependencies": []
+    },
+    {
+      "file": "alpine-baselayout-3.8.0-r0.apk",
+      "repo": "main",
+      "package": "alpine-baselayout",
+      "version": "3.8.0-r0",
+      "size": 8291,
+      "checksum": "Q1fxg/t+GqwBxHOPY6LeAUU2u7fNI=",
+      "installed": 6552,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "alpine-baselayout",
+      "commit": "5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65",
+      "dependencies": [
+        "alpine-baselayout-data=3.8.0-r0",
+        "/bin/sh"
+      ]
+    },
+    {
+      "file": "alpine-baselayout-data-3.8.0-r0.apk",
+      "repo": "main",
+      "package": "alpine-baselayout-data",
+      "version": "3.8.0-r0",
+      "size": 10799,
+      "checksum": "Q1g+VjkMb0zFtt7b4/WzaSolH3rdo=",
+      "installed": 19047,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "alpine-baselayout",
+      "commit": "5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65",
+      "dependencies": []
+    },
+    {
+      "file": "busybox-binsh-1.38.0-r13.apk",
+      "repo": "main",
+      "package": "busybox-binsh",
+      "version": "1.38.0-r13",
+      "size": 1569,
+      "checksum": "Q1OScDrVcOQVjRnzLwt2I8y4Qpius=",
+      "installed": 1,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "busybox",
+      "commit": "4d62dac8d4f41291a4424ce7bc29773a53d72336",
+      "dependencies": [
+        "busybox=1.38.0-r13"
+      ]
+    },
+    {
+      "file": "alpine-release-3.25.1-r0.apk",
+      "repo": "main",
+      "package": "alpine-release",
+      "version": "3.25.1-r0",
+      "size": 2090,
+      "checksum": "Q1FY8KIsuboI9CUr7nj43mDWxGCjQ=",
+      "installed": 343,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "alpine-base",
+      "commit": "23591324c1a3658d08c79dbf8ddda4dec89627a4",
+      "dependencies": [
+        "alpine-keys"
+      ]
+    },
+    {
+      "file": "alpine-keys-2.6-r0.apk",
+      "repo": "main",
+      "package": "alpine-keys",
+      "version": "2.6-r0",
+      "size": 12200,
+      "checksum": "Q11s9gbLftwihYvzYEEaIBC4jXbeY=",
+      "installed": 12961,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "alpine-keys",
+      "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+      "dependencies": []
+    },
+    {
+      "file": "apk-tools-3.0.15-r0.apk",
+      "repo": "main",
+      "package": "apk-tools",
+      "version": "3.0.15-r0",
+      "size": 57848,
+      "checksum": "Q1+Kg7cLG3G7R2qEGkk35TgU10eZI=",
+      "installed": 119192,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "apk-tools",
+      "commit": "1ab06b81452f9ddca1beed16552c2244afe2fac1",
+      "dependencies": [
+        "musl>=1.2.3_git20230424",
+        "libcrypto3>=3.5",
+        "libapk=3.0.15-r0",
+        "ca-certificates-bundle",
+        "so:libapk.so.3.0.0",
+        "so:libc.musl-x86_64.so.1",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "libcrypto3-3.5.10-r0.apk",
+      "repo": "main",
+      "package": "libcrypto3",
+      "version": "3.5.10-r0",
+      "size": 1981258,
+      "checksum": "Q1Rl8HLZ7bLqezeWb6m5/VnkRL9yg=",
+      "installed": 5226070,
+      "license": "Apache-2.0",
+      "architecture": "x86_64",
+      "origin": "openssl",
+      "commit": "50ad5d792191f346db948d0ca6614c561e3d3b4b",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libapk-3.0.15-r0.apk",
+      "repo": "main",
+      "package": "libapk",
+      "version": "3.0.15-r0",
+      "size": 141364,
+      "checksum": "Q1mwxCJ9ffRfrcYjfvXrKBmkfL1U0=",
+      "installed": 293704,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "apk-tools",
+      "commit": "1ab06b81452f9ddca1beed16552c2244afe2fac1",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libcrypto.so.3",
+        "so:libssl.so.3",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "libssl3-3.5.10-r0.apk",
+      "repo": "main",
+      "package": "libssl3",
+      "version": "3.5.10-r0",
+      "size": 383412,
+      "checksum": "Q1wi6e9Q2jwjyj9+MqJa30O2rHtO8=",
+      "installed": 851832,
+      "license": "Apache-2.0",
+      "architecture": "x86_64",
+      "origin": "openssl",
+      "commit": "50ad5d792191f346db948d0ca6614c561e3d3b4b",
+      "dependencies": [
+        "libcrypto3=3.5.10-r0",
+        "so:libc.musl-x86_64.so.1",
+        "so:libcrypto.so.3"
+      ]
+    },
+    {
+      "file": "zlib-1.4-r0.apk",
+      "repo": "main",
+      "package": "zlib",
+      "version": "1.4-r0",
+      "size": 56759,
+      "checksum": "Q1qDG2JUDatFRrLWszVx3sU+o38Qo=",
+      "installed": 108376,
+      "license": "Zlib",
+      "architecture": "x86_64",
+      "origin": "zlib",
+      "commit": "b2950bb0ed4be3c96c018350a4d1848316bf211c",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "ca-certificates-bundle-20261020-r0.apk",
+      "repo": "main",
+      "package": "ca-certificates-bundle",
+      "version": "20261020-r0",
+      "size": 107122,
+      "checksum": "Q1aBKfNNh3rvkqGkksdsyLXQ1x7vQ=",
+      "installed": 178791,
+      "license": "MPL-2.0 AND MIT",
+      "architecture": "x86_64",
+      "origin": "ca-certificates",
+      "commit": "1c5642bff0a86736a8ae3a78f13977867add64ff",
+      "dependencies": []
+    },
+    {
+      "file": "python3-3.14.11-r0.apk",
+      "repo": "main",
+      "package": "python3",
+      "version": "3.14.11-r0",
+      "size": 8607469,
+      "checksum": "Q1w/m6BPfQLztt7cR6vdPh3sF08xE=",
+      "installed": 24063448,
+      "license": "PSF-2.0",
+      "architecture": "x86_64",
+      "origin": "python3",
+      "commit": "30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3",
+      "dependencies": [
+        "libssl3>=3.3.0",
+        "libexpat>=2.9.0",
+        "so:libbz2.so.1",
+        "so:libc.musl-x86_64.so.1",
+        "so:libcrypto.so.3",
+        "so:libexpat.so.1",
+        "so:libffi.so.8",
+        "so:liblzma.so.5",
+        "so:libmpdec.so.4",
+        "so:libncursesw.so.6",
+        "so:libpanelw.so.6",
+        "so:libreadline.so.8",
+        "so:libsqlite3.so.0",
+        "so:libssl.so.3",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "libexpat-2.11.0-r0.apk",
+      "repo": "main",
+      "package": "libexpat",
+      "version": "2.11.0-r0",
+      "size": 65231,
+      "checksum": "Q1pHRtMeiysGm49eTqhe5SuocdjGs=",
+      "installed": 149184,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "expat",
+      "commit": "17a850105cb64f89503b8f0735b3330a65830387",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libbz2-1.0.8-r6.apk",
+      "repo": "main",
+      "package": "libbz2",
+      "version": "1.0.8-r6",
+      "size": 35469,
+      "checksum": "Q17jez3L1rPVPlqugs55zWAm9Vo+M=",
+      "installed": 78480,
+      "license": "bzip2-1.0.6",
+      "architecture": "x86_64",
+      "origin": "bzip2",
+      "commit": "33283848034c9885d984c8e8697c645c57324938",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libffi-3.8.3-r0.apk",
+      "repo": "main",
+      "package": "libffi",
+      "version": "3.8.3-r0",
+      "size": 22828,
+      "checksum": "Q1pr68Uhasa53e8dI8s8RU9K8LrV8=",
+      "installed": 43056,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libffi",
+      "commit": "d99c3fd8c7f7a57b42ca1d1dca5638879aac924c",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "xz-libs-5.8.5-r0.apk",
+      "repo": "main",
+      "package": "xz-libs",
+      "version": "5.8.5-r0",
+      "size": 120378,
+      "checksum": "Q1mb7ge1uzPphN7Akijc4BpdE6c5c=",
+      "installed": 235384,
+      "license": "GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "xz",
+      "commit": "9d880e4d52b41141cc81ecd3e4ad39d7eb607923",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "mpdecimal-4.0.1-r0.apk",
+      "repo": "main",
+      "package": "mpdecimal",
+      "version": "4.0.1-r0",
+      "size": 78806,
+      "checksum": "Q1PtIdjiUtd9XEthKtjjp2HIQzWlA=",
+      "installed": 196552,
+      "license": "BSD-2-Clause",
+      "architecture": "x86_64",
+      "origin": "mpdecimal",
+      "commit": "c0519b85456e9b838e3142e1d233aab0b433b476",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libstdc++.so.6"
+      ]
+    },
+    {
+      "file": "libgcc-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libgcc",
+      "version": "15.2.0-r9",
+      "size": 80348,
+      "checksum": "Q1fNXq2vKXnnXZbbKQ81QCJP1kg8s=",
+      "installed": 173920,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libstdc++-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libstdc++",
+      "version": "15.2.0-r9",
+      "size": 961412,
+      "checksum": "Q1bXjiamZZcnIP6dDM34g5BxHr7UI=",
+      "installed": 2804104,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1"
+      ]
+    },
+    {
+      "file": "libncursesw-6.6_p20261114-r0.apk",
+      "repo": "main",
+      "package": "libncursesw",
+      "version": "6.6_p20261114-r0",
+      "size": 161284,
+      "checksum": "Q1qMVIefLJLClRbAc2Fl92bQY9P5M=",
+      "installed": 346984,
+      "license": "X11",
+      "architecture": "x86_64",
+      "origin": "ncurses",
+      "commit": "ab3642382454a22a21319ef99ee271d18233b069",
+      "dependencies": [
+        "ncurses-terminfo-base=6.6_p20261114-r0",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "ncurses-terminfo-base-6.6_p20261114-r0.apk",
+      "repo": "main",
+      "package": "ncurses-terminfo-base",
+      "version": "6.6_p20261114-r0",
+      "size": 22600,
+      "checksum": "Q1dPwbu3E1PN3ztLWIZ4c7pQMpcc4=",
+      "installed": 106044,
+      "license": "X11",
+      "architecture": "x86_64",
+      "origin": "ncurses",
+      "commit": "ab3642382454a22a21319ef99ee271d18233b069",
+      "dependencies": []
+    },
+    {
+      "file": "libpanelw-6.6_p20261114-r0.apk",
+      "repo": "main",
+      "package": "libpanelw",
+      "version": "6.6_p20261114-r0",
+      "size": 5559,
+      "checksum": "Q1Zm1foFvkiX2akzFfCUASBPxx6sI=",
+      "installed": 17960,
+      "license": "X11",
+      "architecture": "x86_64",
+      "origin": "ncurses",
+      "commit": "ab3642382454a22a21319ef99ee271d18233b069",
+      "dependencies": [
+        "ncurses-terminfo-base=6.6_p20261114-r0",
+        "so:libc.musl-x86_64.so.1",
+        "so:libncursesw.so.6"
+      ]
+    },
+    {
+      "file": "readline-8.3.3-r1.apk",
+      "repo": "main",
+      "package": "readline",
+      "version": "8.3.3-r1",
+      "size": 127192,
+      "checksum": "Q1fZ5oe3fG9anq9fIAVU+ZkQG68EQ=",
+      "installed": 299476,
+      "license": "GPL-3.0-or-later",
+      "architecture": "x86_64",
+      "origin": "readline",
+      "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libncursesw.so.6"
+      ]
+    },
+    {
+      "file": "sqlite-libs-3.54.1-r2.apk",
+      "repo": "main",
+      "package": "sqlite-libs",
+      "version": "3.54.1-r2",
+      "size": 892017,
+      "checksum": "Q1PGl4/MvlSCT9FDNvDFtA43AEJMA=",
+      "installed": 1664912,
+      "license": "blessing",
+      "architecture": "x86_64",
+      "origin": "sqlite",
+      "commit": "eb623da36d9671a3ad661a25d452ce217787c614",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "nodejs-26.15.1-r0.apk",
+      "repo": "main",
+      "package": "nodejs",
+      "version": "26.15.1-r0",
+      "size": 22203714,
+      "checksum": "Q1ZdNePdYIqZD82/TjJDk9SjC1acU=",
+      "installed": 61497784,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "nodejs",
+      "commit": "742eac3052e0ec430321f61cd927f796744e50aa",
+      "dependencies": [
+        "ca-certificates",
+        "/bin/sh",
+        "so:libada.so.4",
+        "so:libbrotlidec.so.1",
+        "so:libbrotlienc.so.1",
+        "so:libc.musl-x86_64.so.1",
+        "so:libcares.so.2",
+        "so:libcrypto.so.3",
+        "so:libffi.so.8",
+        "so:libgcc_s.so.1",
+        "so:libhdr_histogram.so.6",
+        "so:libicui18n.so.78",
+        "so:libicuuc.so.78",
+        "so:libllhttp.so.9.4",
+        "so:libnghttp2.so.14",
+        "so:libsimdjson.so.37",
+        "so:libsimdutf.so.38",
+        "so:libsqlite3.so.0",
+        "so:libssl.so.3",
+        "so:libstdc++.so.6",
+        "so:libz.so.1",
+        "so:libzstd.so.1"
+      ]
+    },
+    {
+      "file": "ca-certificates-20261020-r0.apk",
+      "repo": "main",
+      "package": "ca-certificates",
+      "version": "20261020-r0",
+      "size": 129344,
+      "checksum": "Q1OJW/1NoHGX+JQJzVvsbbckZQvB8=",
+      "installed": 212273,
+      "license": "MPL-2.0 AND MIT",
+      "architecture": "x86_64",
+      "origin": "ca-certificates",
+      "commit": "1c5642bff0a86736a8ae3a78f13977867add64ff",
+      "dependencies": [
+        "/bin/sh",
+        "so:libc.musl-x86_64.so.1",
+        "so:libcrypto.so.3"
+      ]
+    },
+    {
+      "file": "ada-libs-4.1.1-r0.apk",
+      "repo": "main",
+      "package": "ada-libs",
+      "version": "4.1.1-r0",
+      "size": 285468,
+      "checksum": "Q1qTbFxml6aGpyqu+7QmR2jezZiiM=",
+      "installed": 637920,
+      "license": "( Apache-2.0 OR MIT ) AND CC0-1.0",
+      "architecture": "x86_64",
+      "origin": "ada",
+      "commit": "77a44f3806414a82f5ade93b4541a61572c4dccb",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libstdc++.so.6"
+      ]
+    },
+    {
+      "file": "brotli-libs-1.2.1-r0.apk",
+      "repo": "main",
+      "package": "brotli-libs",
+      "version": "1.2.1-r0",
+      "size": 429441,
+      "checksum": "Q1mH0TbEV1NEqsnM8lMT2OfTabimM=",
+      "installed": 980488,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "brotli",
+      "commit": "0555dfaca900c89acfda49a7dd7decc547dcd6a6",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "c-ares-1.34.9-r0.apk",
+      "repo": "main",
+      "package": "c-ares",
+      "version": "1.34.9-r0",
+      "size": 113180,
+      "checksum": "Q1KwZm7N8qYJFSDnFelYN2Mb/MOz0=",
+      "installed": 247512,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "c-ares",
+      "commit": "863067b6a03960f8a8c52f4b8f668f71601ea706",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "hdrhistogram-c-0.12.1-r0.apk",
+      "repo": "main",
+      "package": "hdrhistogram-c",
+      "version": "0.12.1-r0",
+      "size": 26288,
+      "checksum": "Q1ne3Ca1fahppA+wPX+Gk9Ae47wm8=",
+      "installed": 59152,
+      "license": "BSD-2-Clause",
+      "architecture": "x86_64",
+      "origin": "hdrhistogram-c",
+      "commit": "c10cb478eb9b04cdf5162fc9c2f8fa548b6c620f",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "icu-libs-78.3-r0.apk",
+      "repo": "main",
+      "package": "icu-libs",
+      "version": "78.3-r0",
+      "size": 1949568,
+      "checksum": "Q1nDi6sMpeGR7Z75FrTqr8QqsPhwU=",
+      "installed": 4857032,
+      "license": "ICU",
+      "architecture": "x86_64",
+      "origin": "icu",
+      "commit": "272562d96b1c5b44645b90b79985b1e9530fa1e3",
+      "dependencies": [
+        "icu-data=78.3-r0",
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libstdc++.so.6"
+      ]
+    },
+    {
+      "file": "icu-data-en-78.3-r0.apk",
+      "repo": "main",
+      "package": "icu-data-en",
+      "version": "78.3-r0",
+      "size": 1026127,
+      "checksum": "Q1MbDZNZ9KCCPYhinhK0/6fIrc3bc=",
+      "installed": 3022464,
+      "license": "ICU",
+      "architecture": "x86_64",
+      "origin": "icu",
+      "commit": "272562d96b1c5b44645b90b79985b1e9530fa1e3",
+      "dependencies": [
+        "/bin/sh"
+      ]
+    },
+    {
+      "file": "llhttp-9.4.4-r0.apk",
+      "repo": "main",
+      "package": "llhttp",
+      "version": "9.4.4-r0",
+      "size": 22629,
+      "checksum": "Q1GPntruW2EfRg2wqAcQIwU2zN1L4=",
+      "installed": 63088,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "llhttp",
+      "commit": "f8ea0625b480eb7768758762207fdd658f902bb2",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "nghttp2-libs-1.71.0-r0.apk",
+      "repo": "main",
+      "package": "nghttp2-libs",
+      "version": "1.71.0-r0",
+      "size": 63605,
+      "checksum": "Q14tOPbn7xOcxKUjN/TZk7/R2n5mk=",
+      "installed": 136992,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "nghttp2",
+      "commit": "f1de02360edd4c640f0661262a930f4cad6c2c2f",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "simdjson-5.2.0-r0.apk",
+      "repo": "main",
+      "package": "simdjson",
+      "version": "5.2.0-r0",
+      "size": 289040,
+      "checksum": "Q1C8kSrP26KYo3IjricWpItOb0v2M=",
+      "installed": 649960,
+      "license": "Apache-2.0 OR MIT",
+      "architecture": "x86_64",
+      "origin": "simdjson",
+      "commit": "b7fade88b70c4cc7f5df2803455a4e8a077b8a90",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libstdc++.so.6"
+      ]
+    },
+    {
+      "file": "simdutf-9.4.0-r0.apk",
+      "repo": "main",
+      "package": "simdutf",
+      "version": "9.4.0-r0",
+      "size": 295597,
+      "checksum": "Q1VLBz5EWDigYVj7BDFXsY3RdMfP0=",
+      "installed": 800720,
+      "license": "Apache-2.0 OR MIT",
+      "architecture": "x86_64",
+      "origin": "simdutf",
+      "commit": "0d437aedc7bf648482e2e693e5e93a4c280bd537",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libstdc++.so.6"
+      ]
+    },
+    {
+      "file": "zstd-libs-1.6.0-r1.apk",
+      "repo": "main",
+      "package": "zstd-libs",
+      "version": "1.6.0-r1",
+      "size": 346565,
+      "checksum": "Q1xAf7IAeC1zZIkfAy65PIhqXAOfA=",
+      "installed": 661184,
+      "license": "BSD-3-Clause OR GPL-2.0-or-later",
+      "architecture": "x86_64",
+      "origin": "zstd",
+      "commit": "feb6f46f38c5a25cb9b9cebb594733e9edea6be1",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "typescript-go-7.0.2-r1.apk",
+      "repo": "community",
+      "package": "typescript-go",
+      "version": "7.0.2-r1",
+      "size": 9949548,
+      "checksum": "Q1JJ7YVLmYWkP1qLt+9IcGH0Kojfk=",
+      "installed": 29819038,
+      "license": "Apache-2.0",
+      "architecture": "x86_64",
+      "origin": "typescript-go",
+      "commit": "13557777570a4f0ed3d56c91c60c3bfa06218e84",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "openjdk21-jdk-21.0.13.1_p2-r0.apk",
+      "repo": "community",
+      "package": "openjdk21-jdk",
+      "version": "21.0.13.1_p2-r0",
+      "size": 7414956,
+      "checksum": "Q1bJp36LHKPkun1jSirSL9K0wh1F8=",
+      "installed": 11252430,
+      "license": "GPL-2.0-with-classpath-exception",
+      "architecture": "x86_64",
+      "origin": "openjdk21",
+      "commit": "90cefc304b839b0e9da34c061a3b3faf1ee92439",
+      "dependencies": [
+        "openjdk21-jre",
+        "openjdk21-jmods",
+        "so:libc.musl-x86_64.so.1",
+        "so:openjdk21:libjli.so"
+      ]
+    },
+    {
+      "file": "openjdk21-jre-21.0.13.1_p2-r0.apk",
+      "repo": "community",
+      "package": "openjdk21-jre",
+      "version": "21.0.13.1_p2-r0",
+      "size": 1142385,
+      "checksum": "Q1y6WKz+hFpSCn/8qUkvIYKiyIq2s=",
+      "installed": 2533000,
+      "license": "GPL-2.0-with-classpath-exception",
+      "architecture": "x86_64",
+      "origin": "openjdk21",
+      "commit": "90cefc304b839b0e9da34c061a3b3faf1ee92439",
+      "dependencies": [
+        "openjdk21-jre-headless",
+        "so:libX11.so.6",
+        "so:libXext.so.6",
+        "so:libXi.so.6",
+        "so:libXrender.so.1",
+        "so:libXtst.so.6",
+        "so:libasound.so.2",
+        "so:libc.musl-x86_64.so.1",
+        "so:libfreetype.so.6",
+        "so:libgif.so.7",
+        "so:libjpeg.so.8",
+        "so:liblcms2.so.2",
+        "so:libpng16.so.16",
+        "so:openjdk21:libawt.so",
+        "so:openjdk21:libjava.so"
+      ]
+    },
+    {
+      "file": "openjdk21-jre-headless-21.0.13.1_p2-r0.apk",
+      "repo": "community",
+      "package": "openjdk21-jre-headless",
+      "version": "21.0.13.1_p2-r0",
+      "size": 65526326,
+      "checksum": "Q1eqQZcZdsYqTS61VYt9vAkNSzFS0=",
+      "installed": 197582142,
+      "license": "GPL-2.0-with-classpath-exception",
+      "architecture": "x86_64",
+      "origin": "openjdk21",
+      "commit": "90cefc304b839b0e9da34c061a3b3faf1ee92439",
+      "dependencies": [
+        "java-common",
+        "java-cacerts",
+        "so:libc.musl-x86_64.so.1",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "java-common-1.0-r2.apk",
+      "repo": "community",
+      "package": "java-common",
+      "version": "1.0-r2",
+      "size": 2056,
+      "checksum": "Q11Wji5DNWj9BWaMAruQQCiPjM8Kg=",
+      "installed": 1,
+      "license": "GPL-2.0-or-later",
+      "architecture": "x86_64",
+      "origin": "java-common",
+      "commit": "1e61e67f5ea9737205367af45a06991fb26075b0",
+      "dependencies": [
+        "/bin/sh"
+      ]
+    },
+    {
+      "file": "java-cacerts-1.1-r0.apk",
+      "repo": "community",
+      "package": "java-cacerts",
+      "version": "1.1-r0",
+      "size": 1908,
+      "checksum": "Q1llLW8HvytATLOp7ERTT0c9dGgVE=",
+      "installed": 134,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "java-cacerts",
+      "commit": "456b1cc4c980559dc3348bcb25b05e7ded8a863f",
+      "dependencies": [
+        "p11-kit",
+        "p11-kit-trust",
+        "ca-certificates",
+        "/bin/sh"
+      ]
+    },
+    {
+      "file": "p11-kit-0.26.2-r1.apk",
+      "repo": "main",
+      "package": "p11-kit",
+      "version": "0.26.2-r1",
+      "size": 399701,
+      "checksum": "Q1lSE5i75Bbl+iePRH06GhB9Zs6vs=",
+      "installed": 1586639,
+      "license": "BSD-3-Clause",
+      "architecture": "x86_64",
+      "origin": "p11-kit",
+      "commit": "ee64d9bdc216cf3813c7d3807aedb83f22e4455b",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libffi.so.8",
+        "so:libtasn1.so.6"
+      ]
+    },
+    {
+      "file": "libtasn1-4.21.0-r1.apk",
+      "repo": "main",
+      "package": "libtasn1",
+      "version": "4.21.0-r1",
+      "size": 33222,
+      "checksum": "Q10ZDA4FkOb+EeFUNCbNnC/t1k4YU=",
+      "installed": 67424,
+      "license": "LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "libtasn1",
+      "commit": "07f594b86874e6aa9781c35fab4b3481662b7c12",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "p11-kit-trust-0.26.2-r1.apk",
+      "repo": "main",
+      "package": "p11-kit-trust",
+      "version": "0.26.2-r1",
+      "size": 144239,
+      "checksum": "Q1B3gpFamzgOz0wUzMWo/RvTi0nGY=",
+      "installed": 407046,
+      "license": "BSD-3-Clause",
+      "architecture": "x86_64",
+      "origin": "p11-kit",
+      "commit": "ee64d9bdc216cf3813c7d3807aedb83f22e4455b",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libp11-kit.so.0",
+        "so:libtasn1.so.6"
+      ]
+    },
+    {
+      "file": "libx11-1.8.14-r0.apk",
+      "repo": "main",
+      "package": "libx11",
+      "version": "1.8.14-r0",
+      "size": 867763,
+      "checksum": "Q1k4k0nxBhqYOU5XblUfVop5EEeak=",
+      "installed": 2325832,
+      "license": "X11",
+      "architecture": "x86_64",
+      "origin": "libx11",
+      "commit": "92eedfbbb3c66aec3abc0a795e7422412ec5043a",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libxcb.so.1"
+      ]
+    },
+    {
+      "file": "libxcb-1.17.0-r2.apk",
+      "repo": "main",
+      "package": "libxcb",
+      "version": "1.17.0-r2",
+      "size": 236084,
+      "checksum": "Q1yy4C4yehkh4TCpXkvWYZP61CzQA=",
+      "installed": 965712,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxcb",
+      "commit": "5e1b822309fb17cc2ebd46d6fbacb1763acbcdd1",
+      "dependencies": [
+        "so:libXau.so.6",
+        "so:libXdmcp.so.6",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxau-1.0.12-r0.apk",
+      "repo": "main",
+      "package": "libxau",
+      "version": "1.0.12-r0",
+      "size": 5615,
+      "checksum": "Q14Zc84OTAUSFWcXbveSaFobmT0zE=",
+      "installed": 13936,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxau",
+      "commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxdmcp-1.1.5-r1.apk",
+      "repo": "main",
+      "package": "libxdmcp",
+      "version": "1.1.5-r1",
+      "size": 9362,
+      "checksum": "Q1f1V+/xmNRUE3/fyDwLZzX6p7Ihc=",
+      "installed": 26384,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxdmcp",
+      "commit": "614e9166706cec427fc3d907b8d981390a42e088",
+      "dependencies": [
+        "so:libbsd.so.0",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libbsd-0.12.2-r0.apk",
+      "repo": "main",
+      "package": "libbsd",
+      "version": "0.12.2-r0",
+      "size": 30410,
+      "checksum": "Q1ab0Ofy14xaAuB/knfKkmUHeJyac=",
+      "installed": 64272,
+      "license": "BSD-3-Clause",
+      "architecture": "x86_64",
+      "origin": "libbsd",
+      "commit": "02365e78d654a7beb23fd35d7d69f4a649009ede",
+      "dependencies": [
+        "musl",
+        "so:libc.musl-x86_64.so.1",
+        "so:libmd.so.0"
+      ]
+    },
+    {
+      "file": "libmd-1.3.0-r0.apk",
+      "repo": "main",
+      "package": "libmd",
+      "version": "1.3.0-r0",
+      "size": 27914,
+      "checksum": "Q1kUPNQsAfzeChdjAc39wWvYhUxOg=",
+      "installed": 63408,
+      "license": "BSD-3-Clause AND BSD-2-Clause AND ISC AND Beerware AND Public Domain",
+      "architecture": "x86_64",
+      "origin": "libmd",
+      "commit": "b9f624c71024df38a4cd84bc84b51fc3498f15a7",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxext-1.3.7-r0.apk",
+      "repo": "main",
+      "package": "libxext",
+      "version": "1.3.7-r0",
+      "size": 25344,
+      "checksum": "Q119hNL/2id/+/hcq5GuHuSVmH+zI=",
+      "installed": 68496,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxext",
+      "commit": "4ec252fa3e6e8edf16d0d6da3fe6dd39e2263942",
+      "dependencies": [
+        "so:libX11.so.6",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxi-1.8.4-r0.apk",
+      "repo": "main",
+      "package": "libxi",
+      "version": "1.8.4-r0",
+      "size": 28154,
+      "checksum": "Q1vhZbEyzgW9aKELyaApFcVYxcoow=",
+      "installed": 63280,
+      "license": "MIT AND X11",
+      "architecture": "x86_64",
+      "origin": "libxi",
+      "commit": "d1aad58f7070b562ae58f7df80a138e516b80e9b",
+      "dependencies": [
+        "so:libX11.so.6",
+        "so:libXext.so.6",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxrender-0.9.13-r0.apk",
+      "repo": "main",
+      "package": "libxrender",
+      "version": "0.9.13-r0",
+      "size": 16233,
+      "checksum": "Q1O2NWUDnLYJeq7Mwd5+8vG+LgT9k=",
+      "installed": 42880,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxrender",
+      "commit": "80072b594f69b9189b151e5f5f5b86a1fb66f708",
+      "dependencies": [
+        "so:libX11.so.6",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libxtst-1.2.6-r0.apk",
+      "repo": "main",
+      "package": "libxtst",
+      "version": "1.2.6-r0",
+      "size": 9903,
+      "checksum": "Q1nla4pL4wAe3n7jSKhvYwwrI+xBY=",
+      "installed": 26440,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libxtst",
+      "commit": "73f5654773fe89c5be8af82e6315155bd0365851",
+      "dependencies": [
+        "so:libX11.so.6",
+        "so:libXext.so.6",
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "alsa-lib-1.2.16.1-r0.apk",
+      "repo": "main",
+      "package": "alsa-lib",
+      "version": "1.2.16.1-r0",
+      "size": 489200,
+      "checksum": "Q11AVJvGUFcSVIOKJN+AOt4cS3x1I=",
+      "installed": 1267134,
+      "license": "LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "alsa-lib",
+      "commit": "3d335f311df5b6b841bc6871fa1620dfad6f8a3c",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "freetype-2.14.3-r0.apk",
+      "repo": "main",
+      "package": "freetype",
+      "version": "2.14.3-r0",
+      "size": 354376,
+      "checksum": "Q1Dd+Ffltn7V+YnOgGkCRPreteEiU=",
+      "installed": 673920,
+      "license": "FTL OR GPL-2.0-or-later",
+      "architecture": "x86_64",
+      "origin": "freetype",
+      "commit": "ad16b0afc1a315c4095a75ff72ebbe3cfa29b671",
+      "dependencies": [
+        "so:libbrotlidec.so.1",
+        "so:libbz2.so.1",
+        "so:libc.musl-x86_64.so.1",
+        "so:libpng16.so.16",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "libpng-1.6.59-r0.apk",
+      "repo": "main",
+      "package": "libpng",
+      "version": "1.6.59-r0",
+      "size": 95871,
+      "checksum": "Q1/NgGt9Bnbxi7nyT1xH17vW34Gyo=",
+      "installed": 186280,
+      "license": "Libpng",
+      "architecture": "x86_64",
+      "origin": "libpng",
+      "commit": "a25817f5080047111598530e33f3589ff819d840",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "giflib-6.1.3-r0.apk",
+      "repo": "main",
+      "package": "giflib",
+      "version": "6.1.3-r0",
+      "size": 17576,
+      "checksum": "Q1TGeNRH/6UpuXYf82uwk3GiEC1Hw=",
+      "installed": 34416,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "giflib",
+      "commit": "1219878317974e694520f328b3ccdbb38c59433c",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libjpeg-turbo-3.1.3-r0.apk",
+      "repo": "main",
+      "package": "libjpeg-turbo",
+      "version": "3.1.3-r0",
+      "size": 203550,
+      "checksum": "Q1ZatF4HGPYOElaaqS6iF4ZPjpADA=",
+      "installed": 657232,
+      "license": "BSD-3-Clause AND IJG AND Zlib",
+      "architecture": "x86_64",
+      "origin": "libjpeg-turbo",
+      "commit": "5fe6bebf850fc964a8525c81548397c39cb6f7cd",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "lcms2-2.19.1-r0.apk",
+      "repo": "main",
+      "package": "lcms2",
+      "version": "2.19.1-r0",
+      "size": 153300,
+      "checksum": "Q1o58K/JepYhLc3dKN4TTqx607Oh8=",
+      "installed": 340800,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "lcms2",
+      "commit": "6db5bb1893bd91f06a208da1bc797b9218cc4eaa",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "openjdk21-jmods-21.0.13.1_p2-r0.apk",
+      "repo": "community",
+      "package": "openjdk21-jmods",
+      "version": "21.0.13.1_p2-r0",
+      "size": 81413047,
+      "checksum": "Q1s3zwdgIhHidNa6cyzSNPI+ljVj8=",
+      "installed": 87009000,
+      "license": "GPL-2.0-with-classpath-exception",
+      "architecture": "x86_64",
+      "origin": "openjdk21",
+      "commit": "90cefc304b839b0e9da34c061a3b3faf1ee92439",
+      "dependencies": []
+    },
+    {
+      "file": "isl26-0.26-r2.apk",
+      "repo": "main",
+      "package": "isl26",
+      "version": "0.26-r2",
+      "size": 915986,
+      "checksum": "Q1bOnMFzT1mfIxqchbBUlFD0Wq4do=",
+      "installed": 2226792,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "isl26",
+      "commit": "4f94ecd650b5ea9d18882e45048ad78536fd3149",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgmp.so.10"
+      ]
+    },
+    {
+      "file": "gmp-6.3.0-r4.apk",
+      "repo": "main",
+      "package": "gmp",
+      "version": "6.3.0-r4",
+      "size": 220072,
+      "checksum": "Q10g0693KF+ZRrrS7S1eZAIY3P+nw=",
+      "installed": 423880,
+      "license": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+      "architecture": "x86_64",
+      "origin": "gmp",
+      "commit": "206e7b39f7884d62a174aba4d33a42454518c1c2",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "gcc-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "gcc",
+      "version": "15.2.0-r9",
+      "size": 60498722,
+      "checksum": "Q1LyNPQrDxmtagDoUZkWD17IpZJfY=",
+      "installed": 167688104,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "binutils",
+        "libgcc-static",
+        "libgomp=15.2.0-r9",
+        "libatomic=15.2.0-r9",
+        "libgomp=15.2.0-r9",
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libgmp.so.10",
+        "so:libisl.so.23",
+        "so:libmpc.so.3",
+        "so:libmpfr.so.6",
+        "so:libstdc++.so.6",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "binutils-2.45.1-r1.apk",
+      "repo": "main",
+      "package": "binutils",
+      "version": "2.45.1-r1",
+      "size": 3229434,
+      "checksum": "Q1YSqkqvu+vMzQ3FvyrzcJ5Z6yjxY=",
+      "installed": 10583042,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause",
+      "architecture": "x86_64",
+      "origin": "binutils",
+      "commit": "673df4f3ce2e71e9bcfbf64939332917a35795fc",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgcc_s.so.1",
+        "so:libjansson.so.4",
+        "so:libstdc++.so.6",
+        "so:libz.so.1",
+        "so:libzstd.so.1"
+      ]
+    },
+    {
+      "file": "jansson-2.15.1-r0.apk",
+      "repo": "main",
+      "package": "jansson",
+      "version": "2.15.1-r0",
+      "size": 49277,
+      "checksum": "Q1DV/+I9cPm1nuH2pX9EcFbm7KxKw=",
+      "installed": 87832,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "jansson",
+      "commit": "71e8557e8e44bbe04bffec34b6b2693798611f62",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libgcc-static-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libgcc-static",
+      "version": "15.2.0-r9",
+      "size": 2251036,
+      "checksum": "Q1IlWxCHJFQMQMQfTLkT+PN2zaJbc=",
+      "installed": 3289412,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": []
+    },
+    {
+      "file": "libgomp-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libgomp",
+      "version": "15.2.0-r9",
+      "size": 153725,
+      "checksum": "Q1iwWBwqj/oimW0rGXhCSusoYXMgE=",
+      "installed": 338704,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libatomic-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libatomic",
+      "version": "15.2.0-r9",
+      "size": 10236,
+      "checksum": "Q1lmIqOesSqvswNIjZCMpk8eDYQtM=",
+      "installed": 30320,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "mpc1-1.3.1-r1.apk",
+      "repo": "main",
+      "package": "mpc1",
+      "version": "1.3.1-r1",
+      "size": 48546,
+      "checksum": "Q1lfbERXa1vWAmrfwb+CKeMSxRjo4=",
+      "installed": 116336,
+      "license": "LGPL-3.0-or-later",
+      "architecture": "x86_64",
+      "origin": "mpc1",
+      "commit": "84a227baf001b6e0208e3352b294e4d7a40e93de",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgmp.so.10",
+        "so:libmpfr.so.6"
+      ]
+    },
+    {
+      "file": "mpfr4-4.2.2-r0.apk",
+      "repo": "main",
+      "package": "mpfr4",
+      "version": "4.2.2-r0",
+      "size": 313356,
+      "checksum": "Q1hyORISN1eOuZ47oAlRGEnbWFa/A=",
+      "installed": 677184,
+      "license": "LGPL-3.0-or-later",
+      "architecture": "x86_64",
+      "origin": "mpfr4",
+      "commit": "011955c827a3e7545ea82225e1f20c6a06617c7a",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libgmp.so.10"
+      ]
+    },
+    {
+      "file": "g++-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "g++",
+      "version": "15.2.0-r9",
+      "size": 18449634,
+      "checksum": "Q11kYA7wGjGRV3qLTpAH0tUUvG970=",
+      "installed": 47240136,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "libstdc++-dev=15.2.0-r9",
+        "gcc=15.2.0-r9",
+        "musl-dev",
+        "libstdc++=15.2.0-r9",
+        "so:libc.musl-x86_64.so.1",
+        "so:libgmp.so.10",
+        "so:libisl.so.23",
+        "so:libmpc.so.3",
+        "so:libmpfr.so.6",
+        "so:libz.so.1"
+      ]
+    },
+    {
+      "file": "libstdc++-dev-15.2.0-r9.apk",
+      "repo": "main",
+      "package": "libstdc++-dev",
+      "version": "15.2.0-r9",
+      "size": 4145105,
+      "checksum": "Q1Arf1MTChY2/8q8rjYLFkDCwXeFY=",
+      "installed": 22989323,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "gcc",
+      "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+      "dependencies": [
+        "libstdc++=15.2.0-r9"
+      ]
+    },
+    {
+      "file": "musl-dev-1.2.6-r9.apk",
+      "repo": "main",
+      "package": "musl-dev",
+      "version": "1.2.6-r9",
+      "size": 3422658,
+      "checksum": "Q1HOHAVEWUtZ55PNnTl96ju8Fp7PQ=",
+      "installed": 9905037,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "musl",
+      "commit": "f38c79623bcab99467ca6e99bc76a85f6bdd0ba7",
+      "dependencies": [
+        "musl=1.2.6-r9"
+      ]
+    },
+    {
+      "file": "bubblewrap-0.13.1-r1.apk",
+      "repo": "main",
+      "package": "bubblewrap",
+      "version": "0.13.1-r1",
+      "size": 28326,
+      "checksum": "Q1rBaxQHUksCahsQ6Bw+eTfuG7diE=",
+      "installed": 67704,
+      "license": "LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "bubblewrap",
+      "commit": "75c62e8e6405b6664f220b895cedd6372f69f022",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libcap.so.2"
+      ]
+    },
+    {
+      "file": "libcap2-2.78-r1.apk",
+      "repo": "main",
+      "package": "libcap2",
+      "version": "2.78-r1",
+      "size": 21587,
+      "checksum": "Q1bjmq2o+WYH+sUB8DpmeI8LQ1Xb0=",
+      "installed": 48616,
+      "license": "BSD-3-Clause OR GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "libcap",
+      "commit": "7daca2f1f7480ef116712b7763095bc5b2937838",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "setpriv-2.42.4-r3.apk",
+      "repo": "main",
+      "package": "setpriv",
+      "version": "2.42.4-r3",
+      "size": 15082,
+      "checksum": "Q1axaZ4ldVsfUOiSdgXpY4zxj0J4g=",
+      "installed": 34864,
+      "license": "GPL-2.0-or-later",
+      "architecture": "x86_64",
+      "origin": "util-linux",
+      "commit": "087ea48145e24307010ba91f403c5ff8f402568c",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libcap-ng.so.0",
+        "so:libeconf.so.0"
+      ]
+    },
+    {
+      "file": "libcap-ng-0.9.6-r0.apk",
+      "repo": "main",
+      "package": "libcap-ng",
+      "version": "0.9.6-r0",
+      "size": 12694,
+      "checksum": "Q1nLfH5i9MHFBQXNuyfuf0f14Kv4A=",
+      "installed": 40232,
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "architecture": "x86_64",
+      "origin": "libcap-ng",
+      "commit": "2cb8a6d57bd7fccea2f4f3c1d07525db10830122",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "libeconf-0.8.8-r0.apk",
+      "repo": "main",
+      "package": "libeconf",
+      "version": "0.8.8-r0",
+      "size": 26407,
+      "checksum": "Q1C9+Z4wp+z06qBauvLiCudLuSMHY=",
+      "installed": 65672,
+      "license": "MIT",
+      "architecture": "x86_64",
+      "origin": "libeconf",
+      "commit": "5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1"
+      ]
+    },
+    {
+      "file": "python3-pyc-3.14.11-r0.apk",
+      "repo": "main",
+      "package": "python3-pyc",
+      "version": "3.14.11-r0",
+      "size": 1331,
+      "checksum": "Q1SaE2dHcg0CI1ZF6VPx0QYtACoz8=",
+      "installed": 0,
+      "license": "PSF-2.0",
+      "architecture": "x86_64",
+      "origin": "python3",
+      "commit": "30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3",
+      "dependencies": [
+        "python3-pycache-pyc0=3.14.11-r0",
+        "pyc"
+      ]
+    },
+    {
+      "file": "python3-pycache-pyc0-3.14.11-r0.apk",
+      "repo": "main",
+      "package": "python3-pycache-pyc0",
+      "version": "3.14.11-r0",
+      "size": 4651441,
+      "checksum": "Q1Up9qRFgPNFNbGgAQ/DDKOskRI54=",
+      "installed": 12118245,
+      "license": "PSF-2.0",
+      "architecture": "x86_64",
+      "origin": "python3",
+      "commit": "30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3",
+      "dependencies": []
+    },
+    {
+      "file": "pyc-3.14.11-r0.apk",
+      "repo": "main",
+      "package": "pyc",
+      "version": "3.14.11-r0",
+      "size": 1273,
+      "checksum": "Q1Z8C3vupOUmo4VOf5KKHaux8GDAg=",
+      "installed": 0,
+      "license": "PSF-2.0",
+      "architecture": "x86_64",
+      "origin": "python3",
+      "commit": "30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3",
+      "dependencies": []
+    },
+    {
+      "file": "ssl_client-1.38.0-r13.apk",
+      "repo": "main",
+      "package": "ssl_client",
+      "version": "1.38.0-r13",
+      "size": 4684,
+      "checksum": "Q1H6mJxzzOUEOThe3t5S4hJaPqwhM=",
+      "installed": 14384,
+      "license": "GPL-2.0-only",
+      "architecture": "x86_64",
+      "origin": "busybox",
+      "commit": "4d62dac8d4f41291a4424ce7bc29773a53d72336",
+      "dependencies": [
+        "so:libc.musl-x86_64.so.1",
+        "so:libcrypto.so.3",
+        "so:libssl.so.3"
+      ]
+    }
+  ]
+}

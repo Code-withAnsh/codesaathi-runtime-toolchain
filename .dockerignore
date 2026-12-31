@@ -1,0 +1,5 @@
+**
+!Dockerfile
+!packages/
+!packages/**
+!packages-verified.json

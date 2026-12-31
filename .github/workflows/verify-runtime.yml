@@ -1,0 +1,68 @@
+name: Verify generic runtime candidate
+on:
+  workflow_dispatch:
+    inputs:
+      exact_commit:
+        description: Exact reviewed public source commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: generic-runtime-candidate
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.event.repository.private == false && github.repository == 'Code-withAnsh/codesaathi-runtime-toolchain'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Fetch exact public source without credentials
+        env:
+          EXPECTED: ${{ inputs.exact_commit }}
+          ACTUAL: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED" =~ ^[a-f0-9]{40}$ ]]
+          test "$EXPECTED" = "$ACTUAL"
+          git init source
+          git -C source fetch --depth 1 https://github.com/Code-withAnsh/codesaathi-runtime-toolchain.git "$EXPECTED"
+          git -C source checkout --detach FETCH_HEAD
+          test "$(git -C source rev-parse HEAD)" = "$EXPECTED"
+          test "$(df --output=avail -B1 / | tail -1)" -ge 4000000000
+      - name: Verify exact signed public packages and record whole hashes
+        run: |
+          set -euo pipefail
+          cd source
+          python3 prepare.py
+          install -m 644 Dockerfile stage/Dockerfile
+          install -m 644 .dockerignore stage/.dockerignore
+          test "$(du -sb stage | cut -f1)" -le 350000000
+          python3 - <<'PY'
+          import json
+          for p in json.load(open('stage/packages-verified.json'))['packages']:
+           print('PACKAGE_SHA256',p['file'],p['wholeArchiveSha256'],p['signedPayloadSha256'])
+          PY
+      - name: Build one generic toolchain candidate without network install or push
+        run: |
+          set -euo pipefail
+          base=docker.io/library/alpine@sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1
+          docker pull --platform linux/amd64 "$base"
+          docker run --rm --network none --read-only "$base" apk info -v > "$RUNNER_TEMP/base-packages.txt"
+          docker buildx build --platform linux/amd64 --network none --provenance=false --sbom=false --load --tag codesaathi-runtime:generic-candidate source/stage
+          docker image inspect --format '{{.Id}} {{.Os}} {{.Architecture}} {{.Size}}' codesaathi-runtime:generic-candidate
+      - name: Verify all six fixed compiler smokes
+        run: |
+          set -euo pipefail
+          timeout 90s docker run --rm --network none --read-only --user 65534:65534 --cap-drop ALL --security-opt no-new-privileges --memory 1800m --cpus 1 --pids-limit 128 --tmpfs /tmp:rw,exec,nosuid,nodev,size=128m -i codesaathi-runtime:generic-candidate /bin/sh < source/smoke.sh
+      - name: Exact installed package and runtime filesystem evidence
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --read-only codesaathi-runtime:generic-candidate apk info -v > "$RUNNER_TEMP/runtime-packages.txt"
+          id=$(docker create --network none codesaathi-runtime:generic-candidate)
+          trap 'docker rm "$id" >/dev/null' EXIT
+          docker export "$id" -o "$RUNNER_TEMP/runtime-rootfs.tar"
+          test "$(stat -c%s "$RUNNER_TEMP/runtime-rootfs.tar")" -le 1200000000
+          sha256sum "$RUNNER_TEMP/runtime-rootfs.tar"
+          python3 source/inventory.py "$RUNNER_TEMP/base-packages.txt" "$RUNNER_TEMP/runtime-packages.txt" "$RUNNER_TEMP/runtime-rootfs.tar" "$RUNNER_TEMP/runtime-closure.json"
+          printf 'GENERIC_BUILD_ONLY_VERIFIED_NO_REGISTRY_PUSH\n'
