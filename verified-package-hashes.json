@@ -1,0 +1,445 @@
+{
+  "schema": "verified-alpine-amd64-payload-hashes-v1",
+  "sourceIndexSha256": {
+    "main": "d2629c6a029b73fe8b71f4b748b563559773d0833a9f1f4f44c89e4aa0acd986",
+    "community": "e3edaf801c496504704c8572eb96a11987ad3808ee38664f04daa9b5a7f907d6"
+  },
+  "fullAuditSha256": "9d2fe08b78ab2ba5af2a335ed56a59474d0c68b38accc3491a612fd6c051a00f",
+  "packages": {
+    "busybox-1.38.0-r13.apk": {
+      "wholeArchiveSha256": "c052b732278c0ddae64ae49c1e1c0c0243a2657402a3dbd2028d6e75f24b1c8b",
+      "signedPayloadSha256": "6699de5d72aac4f06a2d39a464f50d0f67597a1566451f7b561976927a77c1a3",
+      "signedArchitecture": "x86_64"
+    },
+    "musl-1.2.6-r9.apk": {
+      "wholeArchiveSha256": "abd5638563409610d200098550575d482d8d8da2115052659beed0a4d905f688",
+      "signedPayloadSha256": "6130670f20c7d2765155049b49f80c3950cf69c248cfc76966a267197c8e2049",
+      "signedArchitecture": "x86_64"
+    },
+    "alpine-baselayout-3.8.0-r0.apk": {
+      "wholeArchiveSha256": "63b5c249fa89dbcbe29a0aa1f01d963678b7002de4c00906b1c18f2c48eb30ab",
+      "signedPayloadSha256": "2cef5183afbeeba5463c0c3962e5eeac2d222e68ed01c4567dea697a290e8342",
+      "signedArchitecture": "noarch"
+    },
+    "alpine-baselayout-data-3.8.0-r0.apk": {
+      "wholeArchiveSha256": "3dbb28771844818821ac22a1fc99ebd5fcb99ce2ebc39a5e931773ecde8061c8",
+      "signedPayloadSha256": "c4ee17c838b212f20a3ddf5e355bcbf379c40c81e392574cb20cebc66fd5eac1",
+      "signedArchitecture": "noarch"
+    },
+    "busybox-binsh-1.38.0-r13.apk": {
+      "wholeArchiveSha256": "dff14c9e59422138bc9317b8a6eedaf23aae8ed05b82b02a7d3a1dbf12cad7a4",
+      "signedPayloadSha256": "5d3db9fdc2d15045c776be18493d45ef6a21f123b0af7881b163b933b82d0c86",
+      "signedArchitecture": "noarch"
+    },
+    "alpine-release-3.25.1-r0.apk": {
+      "wholeArchiveSha256": "85ecb85cb10062c771184dbc3065f1c859df97ccf1de851188ca50d5ca618bfa",
+      "signedPayloadSha256": "2b0fffd1c2756b3864d8c43c48374dd4b4c4d735f87d02aed8142f580bf30814",
+      "signedArchitecture": "noarch"
+    },
+    "alpine-keys-2.6-r0.apk": {
+      "wholeArchiveSha256": "7da53029da16114e6879e074b59ef3f5a8aab42c01865b91c35f3715d3fd6afb",
+      "signedPayloadSha256": "151eff56462768b7e59f5ba0fbfd132e0a08f194b15d8a4a4767b2a4854a3f65",
+      "signedArchitecture": "x86_64"
+    },
+    "apk-tools-3.0.15-r0.apk": {
+      "wholeArchiveSha256": "7c8e7dbbcc09bb4fdfe4bebbb061fe8bbb707aa90e369c7c98f8a809a5ec8dfd",
+      "signedPayloadSha256": "71ac3c83d6b9892044b879c5b11ad77e43652f6c71c44cc40cf3fb47a677ab5d",
+      "signedArchitecture": "x86_64"
+    },
+    "libcrypto3-3.5.10-r0.apk": {
+      "wholeArchiveSha256": "9c3030ec11ed1e93de79ed2075e2621d3f40595581df91fe75935d70b68a7b1a",
+      "signedPayloadSha256": "4526bc4f11e7ac9ee8c2d1dc7300c92be63627cbbd052cb7e14f8f446753ef5d",
+      "signedArchitecture": "x86_64"
+    },
+    "libapk-3.0.15-r0.apk": {
+      "wholeArchiveSha256": "64d0d45298b94a2318bff815f45c721d981211feb4bae044e6c5612cd48aeb00",
+      "signedPayloadSha256": "56d490be06bcddedaa48d298b23203f3cf40d02e04d55ba224c5b1cc614305aa",
+      "signedArchitecture": "x86_64"
+    },
+    "libssl3-3.5.10-r0.apk": {
+      "wholeArchiveSha256": "6a470f7a398d115425f2e0393408f5e13e6eba2eebb11091f488e51c91e5d5da",
+      "signedPayloadSha256": "e4d0940809d476f666c9852afda8b00ced4c6f13d45e867b3a53a8bf40fb8a90",
+      "signedArchitecture": "x86_64"
+    },
+    "zlib-1.4-r0.apk": {
+      "wholeArchiveSha256": "c81f2e580754a6bebb9b3a17034082d35cfa275723d5a27c47e8bfdfab18aca7",
+      "signedPayloadSha256": "770e5eadd4759c3a26aa8e5f55aa45084f435ce02ea3fbe7e3dbebb343c45533",
+      "signedArchitecture": "x86_64"
+    },
+    "ca-certificates-bundle-20261020-r0.apk": {
+      "wholeArchiveSha256": "71e9b0df65600594dd5d68b623990ac5fee3612d586baefbe77bdd71e9f91248",
+      "signedPayloadSha256": "ad970ff89e018afbe981ffee28ba47f517e6b1afdfcf0132d61cf1a3b8b33a38",
+      "signedArchitecture": "noarch"
+    },
+    "python3-3.14.11-r0.apk": {
+      "wholeArchiveSha256": "e7fe22b174ace85288bbd03a67a639f0bc3aab121950666f4afb8a2d13fbb6e2",
+      "signedPayloadSha256": "745e97e86fabbee0edde9652f3f742456dce465295940dcafa48081db864223f",
+      "signedArchitecture": "x86_64"
+    },
+    "libexpat-2.11.0-r0.apk": {
+      "wholeArchiveSha256": "1d397c489b4790fd35ff5d697882d5dfb3b91dc8d28b214812db36f7505760f6",
+      "signedPayloadSha256": "e7248bcc680620f58262a405350442e7a0179897bf0e2c215b29c530996a983a",
+      "signedArchitecture": "x86_64"
+    },
+    "libbz2-1.0.8-r6.apk": {
+      "wholeArchiveSha256": "054648db79954c365dd7013697e0c33b065dece1d1cf70119e58f8ec5a11d840",
+      "signedPayloadSha256": "216da3e564ede9b68d36bcf57dd053aaec9dac8f97c9c878a6cad6ff4feace01",
+      "signedArchitecture": "x86_64"
+    },
+    "libffi-3.8.3-r0.apk": {
+      "wholeArchiveSha256": "85f6ea7727424c3f9102b5f5809c8b191e211471ff60c765877427c44f38ec36",
+      "signedPayloadSha256": "9ab0e56d56e810b9af68ab02426bacc5366a5f77ff41276c6e0eb2856ce8e99e",
+      "signedArchitecture": "x86_64"
+    },
+    "xz-libs-5.8.5-r0.apk": {
+      "wholeArchiveSha256": "b83186e63e847012ac95f2edd34e61ccf8a6e117079902d576df775846884d5b",
+      "signedPayloadSha256": "c6472e60bf922621bae0647818f376c6ac979c7492635f9e3f99b5fa09f12d05",
+      "signedArchitecture": "x86_64"
+    },
+    "mpdecimal-4.0.1-r0.apk": {
+      "wholeArchiveSha256": "9e3153644bab4d6efff4fbe41ba872852034706bd0b14dca6b6936746af59d11",
+      "signedPayloadSha256": "6cae00e3fdd0ccbb72f17ea4864f1c63485baa1ce2af37280fd4709633ee9d7e",
+      "signedArchitecture": "x86_64"
+    },
+    "libgcc-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "fa47fc50c5b1e8d99a4419203b64042d8c022e2d51d53c3770e3931a0ee68c16",
+      "signedPayloadSha256": "d9b04e83bc2a759140f94fd7ca2a999111fda5b8dc670a9551d60533276eb105",
+      "signedArchitecture": "x86_64"
+    },
+    "libstdc++-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "f4929ec367086be137ccf13149faae1675e3a6d5affaa9ed3bb21d8202c3f37f",
+      "signedPayloadSha256": "d9bcf0e16fe89bef1f7187b56e94f4ef783b29f931718282e70b83c8180014a4",
+      "signedArchitecture": "x86_64"
+    },
+    "libncursesw-6.6_p20261114-r0.apk": {
+      "wholeArchiveSha256": "8b587a65d09ecbd5d83ad02bec88eaacf7c7420539bf4a8597b42c541216dceb",
+      "signedPayloadSha256": "4fac5deab6861855c84ec782176c83aaa9e7a4b2b9f7424988b3bbdd0c3b8aba",
+      "signedArchitecture": "x86_64"
+    },
+    "ncurses-terminfo-base-6.6_p20261114-r0.apk": {
+      "wholeArchiveSha256": "6649525d0ab6e6e0654b7a91b06295e72b97e79cd9b875280680f6fc6a687f4b",
+      "signedPayloadSha256": "4ce3ca945a1c7c696e71d5a3acd437c9be8e619d9fa7b92e03eb7397fc7a84ea",
+      "signedArchitecture": "noarch"
+    },
+    "libpanelw-6.6_p20261114-r0.apk": {
+      "wholeArchiveSha256": "da2afccec5890bf43a38973209ce60bc029d9aabdf06c91b651e7eb87652c7b0",
+      "signedPayloadSha256": "37daea2f7c4b48d12007a48703cb5c72a5ce57aeef0ca94615e253dd639ca7c1",
+      "signedArchitecture": "x86_64"
+    },
+    "readline-8.3.3-r1.apk": {
+      "wholeArchiveSha256": "066658219a8e18f88abefff0dd71d44fabf30b65acb5ed28de03d56edc1d117a",
+      "signedPayloadSha256": "32d65092c99114bc68810c909df5e51421040521f2d553ae39a4d976f08948b0",
+      "signedArchitecture": "x86_64"
+    },
+    "sqlite-libs-3.54.1-r2.apk": {
+      "wholeArchiveSha256": "81474c3a0f78efab97c95c3043e6fe6db4248fc5d4fac37a98c57603731b112d",
+      "signedPayloadSha256": "321fc9388c3cbaf59678bd8429b74e9dcbf7e418ebd455ea2e095c749dd9bfb2",
+      "signedArchitecture": "x86_64"
+    },
+    "nodejs-26.15.1-r0.apk": {
+      "wholeArchiveSha256": "55ee2b47764667d80b05c3dc5b8da3e5ebf5e91040ee2184e90e33a344fef4b1",
+      "signedPayloadSha256": "7d48ad79ae08c35cdd81b9638db534dd4385dfb7bdb1681b56a16f8351b8fd95",
+      "signedArchitecture": "x86_64"
+    },
+    "ca-certificates-20261020-r0.apk": {
+      "wholeArchiveSha256": "5702c1776910ecdb12917c0d5f77427714ee52e7cea10a1c9471ba334958ad03",
+      "signedPayloadSha256": "998b398952ec453c9e71d89f458e6ee96d718420bc25541a2f009ac1a3cfecd1",
+      "signedArchitecture": "x86_64"
+    },
+    "ada-libs-4.1.1-r0.apk": {
+      "wholeArchiveSha256": "a58d8e83b8311bf5a703aa5acdafc130ed2680c81cda27c582b62f066d6293a0",
+      "signedPayloadSha256": "f5ba3560bffa6349e861433d1bc08f73f2f90567155b6de6de145b55de7de247",
+      "signedArchitecture": "x86_64"
+    },
+    "brotli-libs-1.2.1-r0.apk": {
+      "wholeArchiveSha256": "c67ba30081a2718359e979d9985e5c2cc361eab02ec050d8a24e74ead74e44e4",
+      "signedPayloadSha256": "173bbeb6fa98c55e37428987493f5fd284e7c6c0e40eaef3d04d8fe3443c5734",
+      "signedArchitecture": "x86_64"
+    },
+    "c-ares-1.34.9-r0.apk": {
+      "wholeArchiveSha256": "704193543b3545becd01384efb4f0fea7daf6ee4a636d4120f27e4f904bd9a51",
+      "signedPayloadSha256": "70ed9a3bbfe0fd4990b5f35fec3ca74b0cfcd0ac228e1fb19549edb26d03cca5",
+      "signedArchitecture": "x86_64"
+    },
+    "hdrhistogram-c-0.12.1-r0.apk": {
+      "wholeArchiveSha256": "d1746ccb4e6684e6a83742dc680f7d27c6556f33eb005c5136e3fbb02e5ff44b",
+      "signedPayloadSha256": "40552f732a94da54a0214ce266ea3ac9e5d2340cfbde46c29d5e8438f99a4eea",
+      "signedArchitecture": "x86_64"
+    },
+    "icu-libs-78.3-r0.apk": {
+      "wholeArchiveSha256": "dc44561d30ae4a3b67c4b474f41479917a635b065729efe519a3027fafdd4fb0",
+      "signedPayloadSha256": "ae96e262ceaef3da5be0cb00fa9faa5ea4c2efd25a6cc39cbcfac60fef76f0cd",
+      "signedArchitecture": "x86_64"
+    },
+    "icu-data-en-78.3-r0.apk": {
+      "wholeArchiveSha256": "db3cbff862a15f1d4c8f6beb63d59cded3fe2c3c17e8533caaff8a94dd6c9ca8",
+      "signedPayloadSha256": "394d810848bad05ea439b6d5640e2226f9731af6ed1684265b36ab4a932c7968",
+      "signedArchitecture": "noarch"
+    },
+    "llhttp-9.4.4-r0.apk": {
+      "wholeArchiveSha256": "f4ef3515682bd3e8016025a396906d8713a31b6a7e15cb406440200a318e358e",
+      "signedPayloadSha256": "096f77d3ee4b077f40f12f3c7782ef6a921d42eb5a4ee1350b7ab24d2cc92179",
+      "signedArchitecture": "x86_64"
+    },
+    "nghttp2-libs-1.71.0-r0.apk": {
+      "wholeArchiveSha256": "3e542df1d06b72257c820bf02651de589fe05403bcf2420319ffe2afcd032810",
+      "signedPayloadSha256": "3b17d961f39aa066ac1fc00a3016779a8195aab65a1ee9e6c6bd96f0d970250e",
+      "signedArchitecture": "x86_64"
+    },
+    "simdjson-5.2.0-r0.apk": {
+      "wholeArchiveSha256": "e43caec072eda380388c088fdef84d27d6288b74a2d94e3140e8dcdae9e91edb",
+      "signedPayloadSha256": "3456fd3f2a6dd9f6aecce429473ae8fe7ae29ee3aac678c6f57b4e1243629ae0",
+      "signedArchitecture": "x86_64"
+    },
+    "simdutf-9.4.0-r0.apk": {
+      "wholeArchiveSha256": "b7cae5bf505f43a0bb93e729eaa25d5bd21b7b379e59748cda4d123183836652",
+      "signedPayloadSha256": "bc5a60a877dca3b895089bdd33c430923b97bca0a9b5d231618f315336554204",
+      "signedArchitecture": "x86_64"
+    },
+    "zstd-libs-1.6.0-r1.apk": {
+      "wholeArchiveSha256": "caf4a298cda1f30b9c538dc51cd6871993f4595d2e05c95d611dab305a713b7b",
+      "signedPayloadSha256": "f0543ecddba60eac18fcc318446b825580d7e3e016c4acad20bd580652dd4c6d",
+      "signedArchitecture": "x86_64"
+    },
+    "typescript-go-7.0.2-r1.apk": {
+      "wholeArchiveSha256": "b245da93fe01c30dc209710d37ef2d0e6b1bb39c6d3c24175988d28c9446a5ce",
+      "signedPayloadSha256": "35240df3a5e5cac6cd81f0af1a85ae5fec298559dbd47d8f821333b48474a1c3",
+      "signedArchitecture": "x86_64"
+    },
+    "openjdk21-jdk-21.0.13.1_p2-r0.apk": {
+      "wholeArchiveSha256": "54de89c704a227ff22d11e4a0422323316391ee0e2928765e65d63180cb196d8",
+      "signedPayloadSha256": "672d8bcee60959460be4e553257ef24c21995bae753f4cfd86267ef5810dedc1",
+      "signedArchitecture": "x86_64"
+    },
+    "openjdk21-jre-21.0.13.1_p2-r0.apk": {
+      "wholeArchiveSha256": "6ca57309626b891cc805e324965efffeb5ba9c2c153b9ab4c45c726a7b849be6",
+      "signedPayloadSha256": "ef13ae88f1da86120688411c36b0429318b225ba5d4c5f1550ee6e0584e3713a",
+      "signedArchitecture": "x86_64"
+    },
+    "openjdk21-jre-headless-21.0.13.1_p2-r0.apk": {
+      "wholeArchiveSha256": "33a043a31bef975f42102e8ef334d44637ca540c82f5964f0ca32f1c32486d28",
+      "signedPayloadSha256": "a4f7d6e7eac12b7ee96ce96c3fca63cb9137614417e3488e3f21cd8b84b4f82b",
+      "signedArchitecture": "x86_64"
+    },
+    "java-common-1.0-r2.apk": {
+      "wholeArchiveSha256": "86c4903883f6fa3f4f72767ebba5923a5ff95a92e6536e0fb4fdc1ce82071b54",
+      "signedPayloadSha256": "94f66838dae47ac1c2f94ebf28473fbde8127e6de0eb3d361fdb3ed7bfb4cba1",
+      "signedArchitecture": "noarch"
+    },
+    "java-cacerts-1.1-r0.apk": {
+      "wholeArchiveSha256": "66d5b9b78eccdab82ac06ab513467bab7b390706df9db9ad5f7b696458838354",
+      "signedPayloadSha256": "65549b7f80e078affb42475320e2e1e77cefd5ae1b5a91fd60e1bf20474054f8",
+      "signedArchitecture": "noarch"
+    },
+    "p11-kit-0.26.2-r1.apk": {
+      "wholeArchiveSha256": "186009965d1c2fa9bbc565652f8d12cddc952e06a5eb04dfc4a4e84ecf9826f0",
+      "signedPayloadSha256": "4f23c237385a650ecf3e5da40ad00bbc3ec17a5860a7ce50e6698a5c9ac2d072",
+      "signedArchitecture": "x86_64"
+    },
+    "libtasn1-4.21.0-r1.apk": {
+      "wholeArchiveSha256": "79cd7384a0cb528865f03f7a34d411f44fa588e7da5533fe22a3fedbb303726f",
+      "signedPayloadSha256": "23b43278517323baaf49e58a0a12e4d92c2413630c3bd72fafa20671d21d7e44",
+      "signedArchitecture": "x86_64"
+    },
+    "p11-kit-trust-0.26.2-r1.apk": {
+      "wholeArchiveSha256": "3bdda5b0059e5e41836de2e11d486f25023a73c0a89baf389260747fb8895c1d",
+      "signedPayloadSha256": "06a806ab0cc93c22bf1bfdf32676bce9d08192d77d94991b90ff7b7c017a187e",
+      "signedArchitecture": "x86_64"
+    },
+    "libx11-1.8.14-r0.apk": {
+      "wholeArchiveSha256": "72b12f1a2b00d1741ee61de41abbb4e48bb890d72a3e41448c78eb530d84adb6",
+      "signedPayloadSha256": "e23de539070754265ebe35680b5d0c7cf93d213e3ffe5357fdbf94a9edba8a4e",
+      "signedArchitecture": "x86_64"
+    },
+    "libxcb-1.17.0-r2.apk": {
+      "wholeArchiveSha256": "993fc68886a069c074e87ac3b8182b97af7635d21ccac6105f9ef0dc0fac96d9",
+      "signedPayloadSha256": "157dae796f5a887562c5451499106a5f02bf2fc983100a5a5f3da122c00b8cb6",
+      "signedArchitecture": "x86_64"
+    },
+    "libxau-1.0.12-r0.apk": {
+      "wholeArchiveSha256": "ddb80dec5642b0367352488e0e938a12709b48ba07c9c52be805c02e841140b1",
+      "signedPayloadSha256": "820d22629b4d27e15ef515ca0fd1262164c293d3e5880802562634ae512c4b54",
+      "signedArchitecture": "x86_64"
+    },
+    "libxdmcp-1.1.5-r1.apk": {
+      "wholeArchiveSha256": "a47c6bf18785807495076f3295c0efc9c98b1dfdd0bec24590ffd2f4072db9c5",
+      "signedPayloadSha256": "d813f23113fa02881f744655150ccd2481c3799603c8e8b05e54ce4f4d40fe5e",
+      "signedArchitecture": "x86_64"
+    },
+    "libbsd-0.12.2-r0.apk": {
+      "wholeArchiveSha256": "8a28201f388942e81159dd804cf5910a73adae4c3c7ad41a6aa60b2569b4f748",
+      "signedPayloadSha256": "50768eaeb1545a1af01b9a5fd7c281dc07b3c75d8ffcf970634d5fc8acf8a871",
+      "signedArchitecture": "x86_64"
+    },
+    "libmd-1.3.0-r0.apk": {
+      "wholeArchiveSha256": "a85a24f8be31a5d61426325864a884c5c9c2684a0557e8b4fb1375f06a3dcaf4",
+      "signedPayloadSha256": "3dc874e8f8fd3c297fdf90a381276e7f2da88c8876e01f707fe242a7216112d3",
+      "signedArchitecture": "x86_64"
+    },
+    "libxext-1.3.7-r0.apk": {
+      "wholeArchiveSha256": "291216ac62b4885a7af342391fe3a59c394a2147f0d22cf3fa52eed4a82ea265",
+      "signedPayloadSha256": "57f926cbf7736b1002296ad0ae2b0b55f13d4b33282d2d6d80b73ade7b900582",
+      "signedArchitecture": "x86_64"
+    },
+    "libxi-1.8.4-r0.apk": {
+      "wholeArchiveSha256": "f19299da90059bec6bd6d12aa8adbfb57026db6a6a71b7bd88afa40d5a805403",
+      "signedPayloadSha256": "22e7a9c7a8ef0baa983e9d3a93940f82af8ea448d12e17bd1422577d6291605c",
+      "signedArchitecture": "x86_64"
+    },
+    "libxrender-0.9.13-r0.apk": {
+      "wholeArchiveSha256": "ef3ca637ecc00b6956a5e34d85e39bbbfe435c668f555a00ce7180952edaacaf",
+      "signedPayloadSha256": "1b8b9e4330fd04672b620311a7843de07b8d55a298f3ddb75813623ba622d4ea",
+      "signedArchitecture": "x86_64"
+    },
+    "libxtst-1.2.6-r0.apk": {
+      "wholeArchiveSha256": "395f72ec79dc526dd1368f68f6054e86e1b77c2270842d13597ffdc7fbc38dc6",
+      "signedPayloadSha256": "c19c5ed2c6ba9bcfae2c75c995a8db42dc336ade6f189ff316f9e418618ac376",
+      "signedArchitecture": "x86_64"
+    },
+    "alsa-lib-1.2.16.1-r0.apk": {
+      "wholeArchiveSha256": "ab350a0544927eefb087ae7f13a08a5ae4ea5cd00e086de19bb5dc1a4fb33f1b",
+      "signedPayloadSha256": "880c9aa0e2257c4c2b97f50a6135cc4fe14f6ae93fde4db5f2ca2e537f5676c0",
+      "signedArchitecture": "x86_64"
+    },
+    "freetype-2.14.3-r0.apk": {
+      "wholeArchiveSha256": "3b29df0c081fce1ecab6841801cc188a5b0135b4aa9b9998baa811200f63304a",
+      "signedPayloadSha256": "a1b819b4f5202307a66f15e8b6b58aca9f085f0e4c9314da522f244349f7bade",
+      "signedArchitecture": "x86_64"
+    },
+    "libpng-1.6.59-r0.apk": {
+      "wholeArchiveSha256": "bbd461b3dd0532db36f8775276159d7146f03b387a3e1302b26ac8e1810936da",
+      "signedPayloadSha256": "3919bb6f1ad2faec0ea2df456b175aa06e9549ac2ca76b66a3a3a2dcdd34689e",
+      "signedArchitecture": "x86_64"
+    },
+    "giflib-6.1.3-r0.apk": {
+      "wholeArchiveSha256": "fa5ee04f41ccbe862876d801c8e20008a8308f6dd42147b04251766e66297bd0",
+      "signedPayloadSha256": "888f9505c20767608cd19f58f61b41e8b87e35fec4af864e71a2d0140457dd49",
+      "signedArchitecture": "x86_64"
+    },
+    "libjpeg-turbo-3.1.3-r0.apk": {
+      "wholeArchiveSha256": "ab54454a732754905d97938baf7d72e6caecfb12c4c5bdf2a97187a94c458f41",
+      "signedPayloadSha256": "4494337720e9eb43b055ee6b008723d2f8a93f3eee6466f07abbc26cedc077f1",
+      "signedArchitecture": "x86_64"
+    },
+    "lcms2-2.19.1-r0.apk": {
+      "wholeArchiveSha256": "d40ebc6ea0e1df1c157667192fc30c0f98aed2214691688ee2d9f09b2ba4cbf2",
+      "signedPayloadSha256": "8bb0fbb6e0a0e6220c4f5d773bda57c10405c749fe54e63dc2989f25e6825c3c",
+      "signedArchitecture": "x86_64"
+    },
+    "openjdk21-jmods-21.0.13.1_p2-r0.apk": {
+      "wholeArchiveSha256": "bd472d074917cacbc395f79b4b454e7ecf87aa9002fe9c0f1541e7f009d29087",
+      "signedPayloadSha256": "3bc3f0e3dcecb0e4ec86cac1dfc25adc2ed137b76ef36439a17480272d1993c6",
+      "signedArchitecture": "noarch"
+    },
+    "isl26-0.26-r2.apk": {
+      "wholeArchiveSha256": "782cbf6fb40a40b3a7bdc6d72ed3f9217d61f72aec4caedf8646331b0f0535d2",
+      "signedPayloadSha256": "9b1516f2d49f9f93234b7bbc0dd1bf00e9c679d292a8a56b49ce005b48e01c09",
+      "signedArchitecture": "x86_64"
+    },
+    "gmp-6.3.0-r4.apk": {
+      "wholeArchiveSha256": "2f453d0d7f508170a311cd49bf23024eb36079c2626919fd0d251918d64cde98",
+      "signedPayloadSha256": "d0ab168c53a0b94c8e7a96f6a9d3449c42e33c24c712410bf6cf1fba06c57ab1",
+      "signedArchitecture": "x86_64"
+    },
+    "gcc-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "5ddc7e643557f363e2b033108e81ba93b32ec82fc2887cae7394e456723a5f84",
+      "signedPayloadSha256": "8077fd055ac158f682aaee8c33cabd3b119d21af05c63c1b53ceef4c302fa2cd",
+      "signedArchitecture": "x86_64"
+    },
+    "binutils-2.45.1-r1.apk": {
+      "wholeArchiveSha256": "b654eb77cca70812ea7c4fe1797f6b3bbf1dbfa94f5496144afa1cd373b15f13",
+      "signedPayloadSha256": "a37ca7b4a28a22f206bb453f9878d5162395e0cca725fd5f2da21b75590692c1",
+      "signedArchitecture": "x86_64"
+    },
+    "jansson-2.15.1-r0.apk": {
+      "wholeArchiveSha256": "510b7e602c913e4a1a1957b764b1191003d49132cad82adf4e3980dd277d9376",
+      "signedPayloadSha256": "9175dd0d76e56fb19c57b73915bcd62ff70090e66f70d2325592a922c52fc135",
+      "signedArchitecture": "x86_64"
+    },
+    "libgcc-static-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "a1afacfc4b1c678f14a1597aa5dc9a68a934ccbcacfb2ec7789a5dffd8f29eae",
+      "signedPayloadSha256": "becaff8d80f8523f4bb413c782a7cd8221f217b6a8e37b94a42d3f4ab65464f1",
+      "signedArchitecture": "x86_64"
+    },
+    "libgomp-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "4a97a9ebf8d0f54cbfd7cd135367f4bd45f10350b52a8df0239864565177cab1",
+      "signedPayloadSha256": "17858ab11c7995d91d9295748c183e42f822ac1de29ba2dc167481f9a9984ea3",
+      "signedArchitecture": "x86_64"
+    },
+    "libatomic-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "c6fb201728605a2a3b3a336801d317b6d319bc1c7c322b2341fb25ed90423746",
+      "signedPayloadSha256": "10f8c597d439daaf3b7f1af49e1b1644f13010a0a17593ec42fd3537cf48ad5e",
+      "signedArchitecture": "x86_64"
+    },
+    "mpc1-1.3.1-r1.apk": {
+      "wholeArchiveSha256": "9ed0cea03ed6ffbda84f5a34d53652cd75e2f24af3afb3c398a3d89e93ba4f51",
+      "signedPayloadSha256": "67f6270fcc0157c5f44d0154028cb9cbe9fae39b3bb435659760f1297da1c1ce",
+      "signedArchitecture": "x86_64"
+    },
+    "mpfr4-4.2.2-r0.apk": {
+      "wholeArchiveSha256": "63c36cd475bad2a18d1fc17b96156e31058e3af9f3f66804772847e22ff71bca",
+      "signedPayloadSha256": "132afabd386f1de62166a57b21bfe8c606f8c2f442d840c2d2702335927801a2",
+      "signedArchitecture": "x86_64"
+    },
+    "g++-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "bc1e65b814b53d8f8502cee95fbd64de8980da7a19a400345342d6f4915b3627",
+      "signedPayloadSha256": "a22892f4dbc3ad09c1039b26e17871b0f4968bd369464560dcdc742c838a0df9",
+      "signedArchitecture": "x86_64"
+    },
+    "libstdc++-dev-15.2.0-r9.apk": {
+      "wholeArchiveSha256": "08637b567639953254e8082f557113bf21b30490fb021fbfed17ec62fa69c83b",
+      "signedPayloadSha256": "a7e7987e3dab077e086c675fcb369569b04e15e06053dc1a17125ee066a71d30",
+      "signedArchitecture": "x86_64"
+    },
+    "musl-dev-1.2.6-r9.apk": {
+      "wholeArchiveSha256": "30d0d96cc1bcd6f13e3efc13af867eb18506174e761f71d20254c51481a79a1b",
+      "signedPayloadSha256": "3a902adcbd9e09cf61bc8f2fa40da790d5f1a536f41b1aea5482dd1094769fc4",
+      "signedArchitecture": "x86_64"
+    },
+    "bubblewrap-0.13.1-r1.apk": {
+      "wholeArchiveSha256": "83d8602d197a2ed777d919cbfd75d3793fda3fd1150a18cf96724247516ad369",
+      "signedPayloadSha256": "28c65f350725624d79d041e0828846d022e18499e7a764fbde68970c0fd25f03",
+      "signedArchitecture": "x86_64"
+    },
+    "libcap2-2.78-r1.apk": {
+      "wholeArchiveSha256": "8631839ce731173f4071578c685abfe175d71045a2aa48b359905b5f08e63192",
+      "signedPayloadSha256": "b538ecd0ac1881be52a9a1984ea388ce0bd6ca224cbe8b4523f1b5813f4b5ed0",
+      "signedArchitecture": "x86_64"
+    },
+    "setpriv-2.42.4-r3.apk": {
+      "wholeArchiveSha256": "01749f6cf7e394e2ebd8ef51f96f6b709da713f889146bcc14cb6b79b13a8e9f",
+      "signedPayloadSha256": "db73fe745fd0b7d0f2dda0c7c5e0bae79d5ced77944ddcea10f41af02e399405",
+      "signedArchitecture": "x86_64"
+    },
+    "libcap-ng-0.9.6-r0.apk": {
+      "wholeArchiveSha256": "a8ec10ceaa63dfe07efded59510ad71bba632d287099407711532c2be736930d",
+      "signedPayloadSha256": "8e342d2dbf04d15d4ac2f02b7b8e7dc702ed343db03a4d5ed002fc8079012c40",
+      "signedArchitecture": "x86_64"
+    },
+    "libeconf-0.8.8-r0.apk": {
+      "wholeArchiveSha256": "fc55659af035ee48370ec45d60e14d4c5d4aa332fd9836663216e96663fce587",
+      "signedPayloadSha256": "1ad276c606a4e070224182f93f9edf6089c86999fe64826dac368de9c9217d3c",
+      "signedArchitecture": "x86_64"
+    },
+    "python3-pyc-3.14.11-r0.apk": {
+      "wholeArchiveSha256": "cb066227f3ac6fe98031d23006df3772e2da8ce2c3244f17bc1e3a797ce382d2",
+      "signedPayloadSha256": "b1dd88cdd8bf09af2539d0b345e647129d8fd55c92b6d824b6ecc53efd531028",
+      "signedArchitecture": "noarch"
+    },
+    "python3-pycache-pyc0-3.14.11-r0.apk": {
+      "wholeArchiveSha256": "b2a50521a3e431f02d5af91126a7c1c7ece80366cb978a68e1e3c380eca6f28f",
+      "signedPayloadSha256": "3fb1fa31af35fa205c466effe18ef3d075cf6e32f7e4dab19cef44db3dbe3e92",
+      "signedArchitecture": "x86_64"
+    },
+    "pyc-3.14.11-r0.apk": {
+      "wholeArchiveSha256": "fcc8438e77fbbb036dfc064906d7a9fd7a72a800caa927f327c19760e474bb2f",
+      "signedPayloadSha256": "b1dd88cdd8bf09af2539d0b345e647129d8fd55c92b6d824b6ecc53efd531028",
+      "signedArchitecture": "noarch"
+    },
+    "ssl_client-1.38.0-r13.apk": {
+      "wholeArchiveSha256": "5933ae84f4ad0d1e60752ff39a8016e4a649f0e6817f3cb712f82234a7e97b0f",
+      "signedPayloadSha256": "6edf2aca8c5920f8b2fec6816f935ae49d7089c38c127517ef285f2c012ff33e",
+      "signedArchitecture": "x86_64"
+    }
+  }
+}

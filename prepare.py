@@ -3,6 +3,7 @@ import base64,hashlib,io,json,os,pathlib,re,subprocess,tarfile,zlib,concurrent.f
 P=pathlib.Path(__file__).resolve().parent
 PLAN=json.loads((P/'alpine-amd64-signed-index-plan.json').read_text())
 KEY=P/'alpine-index-key.pem'
+PINS=json.loads((P/'verified-package-hashes.json').read_text())
 SHA=lambda b:hashlib.sha256(b).hexdigest()
 def need(ok,message):
  if not ok:raise RuntimeError(message)
@@ -57,7 +58,8 @@ def audit_payload(data,signed_arch,archive_sha=None):
     # Only these two ordinary Alpine rootfs aliases from the exact
     # publisher-verified package may resolve inside /run. No generic exception.
     exact_run_alias=(archive_sha=="63b5c249fa89dbcbe29a0aa1f01d963678b7002de4c00906b1c18f2c48eb30ab" and e.issym() and (e.name,e.linkname) in (("var/lock","../run/lock"),("var/run","../run")))
-    need(parts and (parts[0] not in ("proc","sys","dev","run") or exact_run_alias),"link to sensitive pseudo-filesystem "+e.name+" -> "+e.linkname)
+    exact_mtab_alias=(archive_sha=="3dbb28771844818821ac22a1fc99ebd5fcb99ce2ebc39a5e931773ecde8061c8" and e.issym() and (e.name,e.linkname)==("etc/mtab","../proc/mounts"))
+    need(parts and (parts[0] not in ("proc","sys","dev","run") or exact_run_alias or exact_mtab_alias),"link to sensitive pseudo-filesystem "+e.name+" -> "+e.linkname)
     links+=1
  return {"links":links,"setidEntries":special_modes}
 def verify_signed_identity(pkg,p,actual_datahash):
@@ -75,6 +77,7 @@ def verify_signed_identity(pkg,p,actual_datahash):
 def main():
  need(SHA(KEY.read_bytes())==PLAN['indexPublicKeyPemSha256'],'key mismatch')
  need(PLAN['platform']=='linux/amd64' and PLAN['packageCount']==87 and len(PLAN['packages'])==87,'plan mismatch')
+ need(PINS['schema']=='verified-alpine-amd64-payload-hashes-v1' and PINS['sourceIndexSha256']==PLAN['signedIndexSha256'] and set(PINS['packages'])=={p['file'] for p in PLAN['packages']},'verified package pin mismatch')
  import tempfile
  stage=P/'stage';need(not stage.exists(),'fresh stage required');stage.mkdir(mode=0o700)
  packages=stage/'packages';packages.mkdir()
@@ -91,11 +94,12 @@ def main():
   with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
    list(pool.map(get,PLAN['packages']))
   for p in PLAN['packages']:
-   f=packages/p['file'];raw=f.read_bytes();sig,_,rest=member(raw,65536);control,compressed,payload=member(rest,5*1024*1024)
+   f=packages/p['file'];raw=f.read_bytes();pin=PINS['packages'][p['file']];need(SHA(raw)==pin['wholeArchiveSha256'],'reviewed whole APK hash mismatch '+p['file']);sig,_,rest=member(raw,65536);control,compressed,payload=member(rest,5*1024*1024)
    verify(exact_entry(sig,'.SIGN.RSA.alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub',1024),compressed,tmp)
    need('Q1'+base64.b64encode(hashlib.sha1(compressed).digest()).decode()==p['checksum'],'control Q1 mismatch')
    pkg=exact_entry(control,'.PKGINFO',100000).decode()
    signed_arch=verify_signed_identity(pkg,p,SHA(payload))
+   need(signed_arch==pin['signedArchitecture'] and SHA(payload)==pin['signedPayloadSha256'],'reviewed signed payload/architecture mismatch '+p['file'])
    expanded,_,tail=member(payload,350*1024*1024);need(not tail,'extra package payload member')
    audit=audit_payload(expanded,signed_arch,SHA(raw))
    receipts.append({**p,'archiveAudit':audit,'signedPackageArchitecture':signed_arch,'wholeArchiveSha256':SHA(raw),'signedPayloadSha256':SHA(payload),'publisherSignatureVerified':True,'indexBindingVerified':True})

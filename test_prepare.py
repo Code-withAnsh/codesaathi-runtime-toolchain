@@ -37,4 +37,14 @@ class Identity(unittest.TestCase):
    with self.assertRaises(RuntimeError):prepare.audit_payload(payload(path,link),'noarch','0'*64)
   for path,link in [('var/evil','../run/lock'),('var/run','../proc/self'),('var/run','../run/secret')]:
    with self.assertRaises(RuntimeError):prepare.audit_payload(payload(path,link),'noarch',digest)
+ def test_exact_signed_mtab_alias_only(self):
+  def payload(path,link):
+   b=io.BytesIO()
+   with tarfile.open(fileobj=b,mode='w') as t:
+    x=tarfile.TarInfo(path);x.type=tarfile.SYMTYPE;x.linkname=link;t.addfile(x)
+   return b.getvalue()
+  digest='3dbb28771844818821ac22a1fc99ebd5fcb99ce2ebc39a5e931773ecde8061c8'
+  self.assertEqual(prepare.audit_payload(payload('etc/mtab','../proc/mounts'),'noarch',digest)['links'],1)
+  for path,link,sha in [('etc/mtab','../proc/mounts','0'*64),('etc/mtab','../proc/self','3dbb28771844818821ac22a1fc99ebd5fcb99ce2ebc39a5e931773ecde8061c8'),('etc/evil','../proc/mounts',digest)]:
+   with self.assertRaises(RuntimeError):prepare.audit_payload(payload(path,link),'noarch',sha)
 if __name__=='__main__':unittest.main()
